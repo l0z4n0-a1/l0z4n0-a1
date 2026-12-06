@@ -34,13 +34,13 @@ each word is a key to a dimension you couldn't see.
 │                                                            │
 │   last 90 days, straight from my own telemetry:            │
 │                                                            │
-│   claude code   1,601 sessions   353,864 turns   59.02B    │
-│   codex         1,086 sessions                    2.08B    │
+│   claude code   1,654 sessions   167,214 turns   28.94B    │
+│   codex         1,088 sessions                    2.08B    │
 │                                                            │
-│   61.1B tokens · 97% cache hit · 4 models routed           │
-│   57% of the work done by agents i never spoke to          │
+│   31.0B tokens · 97% cache hit · 4 model families          │
+│   56% of the work done by agents i never spoke to          │
 │                                                            │
-│   run it on yours: cognitive-claude/tools/cost-audit.py    │
+│   one count per response. no double counting.              │
 │                                                            │
 └────────────────────────────────────────────────────────────┘
 ```
